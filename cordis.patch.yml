@@ -1,0 +1,12 @@
+# dsh-computer-use bundle patch: one insert registering the dual-face plugin.
+# The row id must match the node half's exported cordis `name`.
+- insert:
+    - id: computer-use
+      name: 'dsh-computer-use'
+      config:
+        enabled: false
+        pythonPath: 'python'
+        port: 0
+        shotDir: ''
+        riskyWords: []
+        timeoutMs: 15000
