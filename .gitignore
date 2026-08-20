@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
+
+# local env / secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# editor
+.idea/
+.vscode/
+*.swp
